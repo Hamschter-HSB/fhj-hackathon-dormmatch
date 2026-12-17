@@ -1,0 +1,172 @@
+[
+  {
+    "id": "listing_1",
+    "landlordId": "user_landlord_1",
+    "landlordName": "Campus Living Vienna (Mr. Gruber)",
+    "landlordAvatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=250&q=80",
+    "landlordRating": 4.9,
+    "title": "Modern Single Studio next to Campus WU Vienna",
+    "description": "Fully furnished studio apartment (22m²) with private bathroom, kitchenette with stove & fridge, ergonomic study desk, and 1 Gbit/s fiber optic WiFi. In building: gym, cinema lounge, and rooftop terrace.",
+    "priceMonthly": 495,
+    "deposit": 990,
+    "allInclusive": true,
+    "city": "Wien",
+    "district": "1020 Leopoldstadt",
+    "address": "Welthandelsplatz 4, 1020 Vienna",
+    "universityNearby": "WU Vienna Campus (3 min walk)",
+    "roomType": "Einzelapartment",
+    "sizeSqm": 22,
+    "availableFrom": "2026-11-01",
+    "isAvailable": true,
+    "verified": true,
+    "badgeText": "Top Pick WU",
+    "images": [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80"
+    ],
+    "features": [
+      "Private Kitchen",
+      "Private Bathroom",
+      "Gym included",
+      "High-Speed WiFi",
+      "Laundry in house",
+      "Bike Storage"
+    ],
+    "createdAt": "2026-09-20T10:00:00.000Z"
+  },
+  {
+    "id": "listing_2",
+    "landlordId": "user_landlord_1",
+    "landlordName": "Campus Living Vienna (Mr. Gruber)",
+    "landlordAvatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=250&q=80",
+    "landlordRating": 4.9,
+    "title": "Bright Room in 2-Person Flat near TU Vienna Karlsplatz",
+    "description": "Sunny, cozy room (18m²) in a 2-person student flat. Shared modern kitchen and bathroom with only one other TU student. Only 7 minutes walk to the main TU Vienna building.",
+    "priceMonthly": 420,
+    "deposit": 840,
+    "allInclusive": true,
+    "city": "Wien",
+    "district": "1040 Wieden",
+    "address": "Favoritenstraße 18, 1040 Vienna",
+    "universityNearby": "TU Vienna Karlsplatz (7 min walk)",
+    "roomType": "WG-Zimmer",
+    "sizeSqm": 18,
+    "availableFrom": "2026-11-15",
+    "isAvailable": true,
+    "verified": true,
+    "badgeText": "TU Campus Proximity",
+    "images": [
+      "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "features": [
+      "Furnished",
+      "Balcony Access",
+      "U1/U4 Karlsplatz",
+      "Study Room",
+      "Elevator"
+    ],
+    "createdAt": "2026-09-25T11:00:00.000Z"
+  },
+  {
+    "id": "listing_3",
+    "landlordId": "user_landlord_2",
+    "landlordName": "Dr. Helene Bauer (Mozart Residence Graz)",
+    "landlordAvatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=250&q=80",
+    "landlordRating": 4.8,
+    "title": "Subsidized Single Room in Graz Student Residence",
+    "description": "Completely renovated student dormitory right in the university district of Graz. Private shower/toilet, soundproof windows, lovely community garden with BBQ, and quiet study library.",
+    "priceMonthly": 360,
+    "deposit": 500,
+    "allInclusive": true,
+    "city": "Graz",
+    "district": "8010 Geidorf",
+    "address": "Halbärthgasse 12, 8010 Graz",
+    "universityNearby": "University of Graz & MedUni (4 min)",
+    "roomType": "Einzelzimmer Wohnheim",
+    "sizeSqm": 16,
+    "availableFrom": "2026-10-25",
+    "isAvailable": true,
+    "verified": true,
+    "badgeText": "Foundation Rate",
+    "images": [
+      "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=80"
+    ],
+    "features": [
+      "Subsidized",
+      "Garden & BBQ",
+      "Music Rehearsal Room",
+      "High-Speed Internet",
+      "Hallway Cleaning Service"
+    ],
+    "createdAt": "2026-09-28T14:00:00.000Z"
+  },
+  {
+    "id": "listing_4",
+    "landlordId": "user_landlord_3",
+    "landlordName": "Urban Green Dorms Salzburg",
+    "landlordAvatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=250&q=80",
+    "landlordRating": 4.7,
+    "title": "Eco-Design Studio with Mountain View & Balcony in Salzburg",
+    "description": "Modern eco-friendly passive house for students in Salzburg-Nonntal. Private south-facing balcony with mountain panorama, underfloor heating, boxspring bed, and kitchenette.",
+    "priceMonthly": 530,
+    "deposit": 1000,
+    "allInclusive": true,
+    "city": "Salzburg",
+    "district": "5020 Nonntal",
+    "address": "Hellbrunner Allee 7, 5020 Salzburg",
+    "universityNearby": "Paris Lodron University of Salzburg (Nonntal)",
+    "roomType": "Einzelapartment",
+    "sizeSqm": 25,
+    "availableFrom": "2026-11-01",
+    "isAvailable": true,
+    "verified": true,
+    "badgeText": "Panorama View",
+    "images": [
+      "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80"
+    ],
+    "features": [
+      "Balcony",
+      "Climate Neutral",
+      "Co-Working Lounge",
+      "Washing Machine in Studio",
+      "Bike Garage"
+    ],
+    "createdAt": "2026-10-02T16:00:00.000Z"
+  },
+  {
+    "id": "listing_5",
+    "landlordId": "user_landlord_1",
+    "landlordName": "Campus Living Vienna (Mr. Gruber)",
+    "landlordAvatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=250&q=80",
+    "landlordRating": 4.9,
+    "title": "Penthouse Room in 3-Person Flat at Vienna Central Station",
+    "description": "Spacious room with private loggia on the 7th floor. Excellent public transit (U1, S-Bahn, regional trains). Overlooking the Sonnwendviertel park. Ideal for MedUni or Main Uni students.",
+    "priceMonthly": 470,
+    "deposit": 900,
+    "allInclusive": true,
+    "city": "Wien",
+    "district": "1100 Favoriten",
+    "address": "Gudrunstraße 22, 1100 Vienna",
+    "universityNearby": "MedUni Vienna & Main Uni (12 min U1)",
+    "roomType": "WG-Zimmer",
+    "sizeSqm": 20,
+    "availableFrom": "2026-12-01",
+    "isAvailable": false,
+    "verified": true,
+    "badgeText": "Currently Rented",
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=800&q=80"
+    ],
+    "features": [
+      "Loggia",
+      "Subway 2 min",
+      "Shared Kitchen",
+      "Dishwasher"
+    ],
+    "createdAt": "2026-09-15T09:00:00.000Z"
+  }
+]

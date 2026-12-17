@@ -1,0 +1,45 @@
+[
+  {
+    "id": "app_1792071368064_baz58",
+    "createdAt": "2026-10-15T13:36:08.064Z",
+    "status": "pending",
+    "listingId": "listing_1",
+    "listingTitle": "Modern Single Studio next to Campus WU Vienna",
+    "studentId": "user_student_1",
+    "studentName": "Lukas Weber",
+    "studentEmail": "lukas.student@univie.ac.at",
+    "studentUniversity": "University of Vienna (Computer Science)",
+    "studentAvatar": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=250&q=80",
+    "landlordId": "user_landlord_1",
+    "message": "Hello! I am very interested in this room and would like to accept the offer. Enrollment certificate and proof of financing are ready to provide. AAAA",
+    "moveInDate": "2026-11-02"
+  },
+  {
+    "id": "app_1",
+    "listingId": "listing_1",
+    "listingTitle": "Modern Single Studio next to Campus WU Vienna",
+    "studentId": "user_student_2",
+    "studentName": "Sophie Mayer",
+    "studentEmail": "sophie.mayer@wu.ac.at",
+    "studentUniversity": "WU Vienna University of Economics",
+    "landlordId": "user_landlord_1",
+    "message": "Hello Mr. Gruber, I am a 3rd semester student at WU and would love to accept this studio offer! Proof of financing is ready.",
+    "moveInDate": "2026-11-01",
+    "status": "accepted",
+    "createdAt": "2026-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "app_2",
+    "listingId": "listing_2",
+    "listingTitle": "Bright Room in 2-Person Flat near TU Vienna Karlsplatz",
+    "studentId": "user_student_1",
+    "studentName": "Lukas Weber",
+    "studentEmail": "lukas.student@univie.ac.at",
+    "studentUniversity": "University of Vienna (Computer Science)",
+    "landlordId": "user_landlord_1",
+    "message": "Dear Mr. Gruber, I am looking for a quiet room with fast internet starting November for my Master thesis work. Best regards, Lukas Weber.",
+    "moveInDate": "2026-11-15",
+    "status": "pending",
+    "createdAt": "2026-10-12T15:30:00.000Z"
+  }
+]
