@@ -92,7 +92,7 @@ Complete REST API & Socket.io specification can be found in [API_DOCUMENTATION.m
 | Name | Role |
 |---|---|
 | [Farheen Jadoon](https://github.com/FarheenJadoon) | Developer |
-| Max Goldman | Developer |
+| [Maxi Goldmann](https://github.com/maxigoldy) | Developer |
 | Lynn Brandsma | Project Manager |
 
 ----
