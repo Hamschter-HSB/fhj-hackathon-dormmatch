@@ -6,6 +6,17 @@ Picture this: you find a room that looks perfect, message the landlord, wait two
 
 DormMatch is a student housing app for Austria built around three things: honest listings, the full cost upfront, and a search that takes minutes, not days.
 
+<img width="1241" height="712" alt="Bildschirmfoto 2026-12-17 um 11 15 19" src="https://github.com/user-attachments/assets/8efa992a-b642-4aeb-8368-25d854b33c8a" />
+
+<img width="1239" height="707" alt="Bildschirmfoto 2026-12-17 um 11 15 51" src="https://github.com/user-attachments/assets/9f1a7e07-3a05-417b-8e54-3b8c21b7de61" />
+
+<img width="1247" height="709" alt="Bildschirmfoto 2026-12-17 um 11 16 41" src="https://github.com/user-attachments/assets/e39ce722-776c-4f9d-9f58-6a91b72a7750" />
+
+<img width="1245" height="705" alt="Bildschirmfoto 2026-12-17 um 11 16 12" src="https://github.com/user-attachments/assets/fd78aa49-2f29-4fe3-904d-4c9002c2d375" />
+
+<img width="1232" height="702" alt="Bildschirmfoto 2026-12-17 um 11 17 08" src="https://github.com/user-attachments/assets/b45e5d68-c879-43d2-a28d-c068ece9b669" />
+
+
 ## Idea
 
 Looking for student housing means jumping between several portals, and not everything you find can be trusted. Some listings are fake, some links lead nowhere, and the real cost is often unclear until you've already contacted someone.
@@ -84,3 +95,6 @@ Complete REST API & Socket.io specification can be found in [API_DOCUMENTATION.m
 | Max Goldman | Developer |
 | Lynn Brandsma | Project Manager |
 
+----
+This project was part of hackathon at the FH-Joanneum, Austria in December 2026.
+----
